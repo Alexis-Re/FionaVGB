@@ -1,0 +1,19 @@
+{
+  "name": "FixAle · Gestión del comercio",
+  "short_name": "FixAle",
+  "description": "Productos, precios, stock y pedidos de tu comercio.",
+  "theme_color": "#234c3a",
+  "background_color": "#f5f4ee",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "es-AR",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
